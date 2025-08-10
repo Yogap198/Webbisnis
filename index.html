@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Web Pembukuan Sederhana</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Pembukuan Sederhana</h1>
+  </header>
+
+  <section class="input-section">
+    <h2>Tambah Transaksi</h2>
+    <form id="form-transaksi">
+      <label>
+        Tanggal:
+        <input type="date" id="tanggal" required />
+      </label>
+      <label>
+        Keterangan:
+        <input type="text" id="keterangan" placeholder="Contoh: Jualan, Beli bahan" required />
+      </label>
+      <label>
+        Jenis:
+        <select id="jenis" required>
+          <option value="pemasukan">Pemasukan</option>
+          <option value="pengeluaran">Pengeluaran</option>
+        </select>
+      </label>
+      <label>
+        Jumlah (Rp):
+        <input type="number" id="jumlah" min="1" required />
+      </label>
+      <button type="submit">Tambah</button>
+    </form>
+  </section>
+
+  <section class="filter-section">
+    <h2>Filter Tanggal</h2>
+    <label>
+      Dari:
+      <input type="date" id="filter-dari" />
+    </label>
+    <label>
+      Sampai:
+      <input type="date" id="filter-sampai" />
+    </label>
+    <button id="btn-filter">Filter</button>
+    <button id="btn-reset">Reset Filter</button>
+  </section>
+
+  <section class="table-section">
+    <h2>Daftar Transaksi</h2>
+    <table id="tabel-transaksi">
+      <thead>
+        <tr>
+          <th>Tanggal</th>
+          <th>Keterangan</th>
+          <th>Jenis</th>
+          <th>Jumlah (Rp)</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Data transaksi muncul di sini -->
+      </tbody>
+    </table>
+  </section>
+
+  <section class="summary-section">
+    <h2>Rekapitulasi</h2>
+    <p>Total Pemasukan: <span id="total-pemasukan">0</span> Rp</p>
+    <p>Total Pengeluaran: <span id="total-pengeluaran">0</span> Rp</p>
+    <p>Saldo: <span id="saldo">0</span> Rp</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

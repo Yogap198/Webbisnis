@@ -1,0 +1,115 @@
+/* style.css */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f0f5fb;
+  color: #0d1a4c;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #1e40af; /* biru terang */
+}
+
+h2 {
+  color: #2563eb; /* biru medium */
+  margin-bottom: 10px;
+}
+
+input, select, button {
+  padding: 8px;
+  margin: 5px 0 15px 0;
+  border: 1px solid #93c5fd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+input[type="date"], input[type="number"], input[type="text"], select {
+  width: 100%;
+  max-width: 300px;
+}
+
+button {
+  background-color: #3b82f6; /* biru kuat */
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  max-width: 150px;
+}
+
+button:hover {
+  background-color: #2563eb; /* biru medium */
+}
+
+section {
+  background-color: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 6px rgb(37 99 235 / 0.2);
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #93c5fd;
+  text-align: left;
+}
+
+th {
+  background-color: #3b82f6;
+  color: white;
+}
+
+td:nth-child(3) {
+  text-transform: capitalize;
+}
+
+td:nth-child(4) {
+  font-weight: 700;
+  color: #1e40af;
+}
+
+td button {
+  background-color: #ef4444; /* merah untuk tombol hapus */
+  padding: 5px 10px;
+  font-size: 0.9rem;
+  border-radius: 5px;
+}
+
+td button:hover {
+  background-color: #b91c1c;
+}
+
+.summary-section p {
+  font-size: 1.2rem;
+  margin: 8px 0;
+}
+
+@media (max-width: 600px) {
+  input[type="date"], input[type="number"], input[type="text"], select, button {
+    max-width: 100%;
+  }
+}
